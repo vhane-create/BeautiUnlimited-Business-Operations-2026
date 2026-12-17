@@ -1,6 +1,6 @@
 # Simulation control results
 
-Each value counts exceptions in the full generated dataset.
+Each value counts exceptions in the complete pro forma dataset.
 
 | Control | Exceptions |
 |---|---:|
