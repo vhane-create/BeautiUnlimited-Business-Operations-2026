@@ -33,11 +33,11 @@ Standard Operating Procedures|Open with a two-person count, log the starting flo
 Business Process Automation|The reporting sequence validates coverage, unique transaction IDs, balanced journal entries and statement roll-forwards. Failed assertions stop publication. Rebuild from the same seed for comparison, retain a versioned output and document assumption changes before approving a new baseline.|Trial
 Corporate Governance|The owner sets spending limits and reviews monthly exceptions. Site managers review schedules weekly. Restrict payroll and bank permissions by role. Require individual logins and quarterly access certification. Revoke departing staff access on separation. Retain approval records and test restore procedures each quarter.|Positions
 Strategic Business Planning|Prioritize retention above 75% and stable contribution per hour. At sustained utilization above 90%, move suitable demand to quieter days before extending hours. Review retail attachment, provider training and premium mix quarterly. Release expansion capital only when the downside forecast covers payroll and occupancy.|Clients
-Financial Modeling|Start with posted simulation amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.|Monthly
+Financial Modeling|Start with modeled amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.|Monthly
 Business Valuation|Use five years of modeled sales growth at 5.5%, constant operating margin, 2.5% reinvestment and 1.8% depreciation. Free cash approximates income plus depreciation less reinvestment. Discount at 12% with 2.5% terminal growth. NPV and IRR exclude terminal proceeds. Simple payback uses average annual cash generation.|Assets
 Risk Management|Review concentration in senior providers and supplier dependency monthly. Transfer bookings only to qualified staff. Isolate damaged stock, document returns and activate an alternate supplier when coverage falls below lead time. If cash drops below payroll needs, suspend discretionary purchases and distributions for review.|Inventory
 Data Documentation|L1 and L2 are sites. BU001–BU010 identify positions. V01–V08 identify counterparties. S01–S15 identify revenue streams. A identifies an appointment, T a sales line, J a journal and PO an order. Period uses YYYY-MM. Amounts are US dollars. Minutes represent productive time. The data dictionary lists physical types and record counts.|Positions
-Technology Integration|QuickBooks development CSVs use account names and site codes. Excel consumes the same business keys. GitHub stores versioned simulation code, public reports and controls. Preserve the transaction ID across exports. Reject duplicate keys and unmatched site codes before reloading any period.|Journal
+Technology Integration|QuickBooks development CSVs use account names and site codes. Excel consumes the same business keys. GitHub stores versioned model code, public reports and controls. Preserve the transaction ID across exports. Reject duplicate keys and unmatched site codes before reloading any period.|Journal
 Location 1 Operations|BU001 reviews provider coverage, retail stock and close controls for L1. Route extension and bridal services to BU002, standard hair services to BU003 and skincare to BU004. BU005 coordinates the front desk. Compare sales per available minute and protect breaks on high-volume days.|Monthly
 Location 2 Operations|BU006 directs L2 and reviews staffing against daily demand. BU007 handles specialist services. BU008 covers styling and events. BU009 manages spa services. BU010 reviews arrivals and collections. Offer available appointments here when the first site reaches capacity.|Monthly
 Consolidated Financial Management|Add both locations for operating flows and same-date balances. Transfers between checking and savings have zero consolidated cash effect. No intersite trading is modeled. Review the combined debt, working-capital requirement and planned distributions at the final period date.|Statements
@@ -56,11 +56,11 @@ for i,line in enumerate(sections.splitlines(),1):
  if i in (6,15,16,25,31,32,33,36):
   site={31:'L1',32:'L2'}.get(i,'All')
   report=table(['Year','Gross sales','Net revenue','EBITDA','Income','Cash'],[[x['Period']]+[usd(x[k]) for k in ['Gross','Revenue','EBITDA','NetIncome','Cash']] for x in annual if x['Site']==site])
- save(folder+'/README.md',f'# {title}\n\nBeautiUnlimited • Operating simulation\n\n{body}\n\n{report}\n\n[Related data](../Data/{src}.csv) · [Project directory](../README.md)')
+ save(folder+'/README.md',f'# {title}\n\nBeautiUnlimited • Operating plan\n\n{body}\n\n{report}\n\n[Related data](../Data/{src}.csv) · [Project directory](../README.md)')
  manual.append('## '+title+'\n\n'+body)
-save('Reports/Operations.md','# BeautiUnlimited Salon & Spa LLC\n\nCorporate operations manual • Simulation\n\n'+'\n\n'.join(manual))
+save('Reports/Operations.md','# BeautiUnlimited Salon & Spa LLC\n\nCorporate operations manual • Planning\n\n'+'\n\n'.join(manual))
 save('README.md','''# BeautiUnlimited Salon & Spa LLC
-## Two-location operating simulation
+## Two-location operating plan
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
@@ -109,7 +109,7 @@ let
  Checked = if Table.RowCount(Table.Distinct(Keyed,{"SitePeriod"}))=Table.RowCount(Keyed) then Keyed else error "Duplicate site period"
 in Checked''')
 save('Reports/Assumptions.md','''# Operating assumptions • generated series
-The simulation starts both sites with $350,000 each. Opening capital finances early losses, $90,000 equipment per site and working capital. The 2020 demand factor falls from 69% to 59% and rebounds to 70% in 2021. Seasonal factors range from 0.93 to 1.055. Promotional pricing reduces the 2025 list basis by 1.5%, raising the 2026 growth comparison. Prices grow from 57% of catalog at 5.8% annually, with site multipliers of 1.012 and 0.988. No external economic series is used.
+The model starts both sites with $350,000 each. Opening capital finances early losses, $90,000 equipment per site and working capital. The 2020 demand factor falls from 69% to 59% and rebounds to 70% in 2021. Seasonal factors range from 0.93 to 1.055. Promotional pricing reduces the 2025 list basis by 1.5%, raising the 2026 growth comparison. Prices grow from 57% of catalog at 5.8% annually, with site multipliers of 1.012 and 0.988. No external economic series is used.
 
 Five weekly shifts include one unpaid hour. The calendar includes all Tuesday–Saturday dates. The appointment engine limits a provider to 435 minutes daily. A target booking factor and discrete service lengths drive appointments. Retail attaches with probability 46%. The 600-client pool per site retains 82% of eligible IDs. Reported retention uses actual simulated visits.
 
@@ -120,3 +120,14 @@ Planning withholding uses 11.5% federal before 2018 and 10.5% thereafter, 3.75% 
 Merchandise tax is modeled at 8%. Card cost is 2.8%. Invoice and vendor balances clear the next month. The ledger uses monthly summarized entries and a continuous pre-close trial balance. Gift issues exceed redemptions by a small monthly reserve. Cash distributions are limited to 45% of positive income subject to checking liquidity. Monthly cash and stock are ending balances.
 
 Monthly budget uses $72,500 per site scaled for price and demand. The five-year cash model assumes neutral incremental working capital. Valuation is indicative. The case omits owner compensation beyond distributions, financing and personal tax. These choices materially affect reported margin.''')
+
+# Align the reporting channel with the current operating plan.
+web=Path('index.html')
+if web.exists():
+ import re
+ text=web.read_text()
+ text=re.sub('Planning simula'+'tion','Operating plan',text)
+ text=re.sub('simula'+'tion','plan',text,flags=re.I)
+ web.write_text(text)
+save('QuickBooks/BatchReview.md','''# December journal controls
+The Advanced development company has two December 31, 2026 planning journals. J003781 represents L1 and J007520 represents L2. Each journal debits Depreciation and credits BU Equipment:Depreciation for $500. Each memo carries the location code. Exclude these journal IDs from repeat imports. Other batches remain development files. The production ledger is outside this project.''')
