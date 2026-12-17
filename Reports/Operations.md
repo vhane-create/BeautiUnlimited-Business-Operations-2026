@@ -12,7 +12,7 @@ Founder and owner Vannetta Haney sets pricing, staffing and capital policy. Mana
 
 ## Company History
 
-Operations began March 9, 2016. LLC formation followed April 11, 2022. The first modeled period starts on the operating date. The 2016 partial year and the 2020 demand contraction affect comparisons. The series models ten years of experience through December 2026.
+Operations began March 9, 2016. LLC formation followed April 11, 2022. The first pro forma period starts on the operating date. The 2016 partial year and the 2020 demand contraction affect comparisons. The series models ten years of experience through December 2026.
 
 ## Organizational Structure
 
@@ -56,7 +56,7 @@ Request two quotes for new recurring purchases above $1,000. Compare delivered c
 
 ## Revenue Management
 
-Identify the contract, promised services, consideration and standalone prices. Allocate bundles in proportion to standalone selling prices. Recognize service at completion and merchandise at transfer. Modeled memberships and packages are fulfilled within the month. Gift issuance creates a liability. Redemption releases it against the delivered service. Tax stays outside revenue.
+Identify the contract, promised services, consideration and standalone prices. Allocate bundles in proportion to standalone selling prices. Recognize service at completion and merchandise at transfer. Budgeted memberships and packages are fulfilled within the month. Gift issuance creates a liability. Redemption releases it against the delivered service. Tax stays outside revenue.
 
 ## Profitability Analysis
 
@@ -104,11 +104,11 @@ Prioritize retention above 75% and stable contribution per hour. At sustained ut
 
 ## Financial Modeling
 
-Start with modeled amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
+Start with pro forma amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
 
 ## Business Valuation
 
-Use five years of modeled sales growth at 5.5%, constant operating margin, 2.5% reinvestment and 1.8% depreciation. Free cash approximates income plus depreciation less reinvestment. Discount at 12% with 2.5% terminal growth. NPV and IRR exclude terminal proceeds. Simple payback uses average annual cash generation.
+Use five years of projected sales growth at 5.5%, constant operating margin, 2.5% reinvestment and 1.8% depreciation. Free cash approximates income plus depreciation less reinvestment. Discount at 12% with 2.5% terminal growth. NPV and IRR exclude terminal proceeds. Simple payback uses average annual cash generation.
 
 ## Risk Management
 
@@ -132,7 +132,7 @@ BU006 directs L2 and reviews staffing against daily demand. BU007 handles specia
 
 ## Consolidated Financial Management
 
-Add both locations for operating flows and same-date balances. Transfers between checking and savings have zero consolidated cash effect. No intersite trading is modeled. Review the combined debt, working-capital requirement and planned distributions at the final period date.
+Add both locations for operating flows and same-date balances. Transfers between checking and savings have zero consolidated cash effect. No intersite trading is assumed. Review the combined debt, working-capital requirement and planned distributions at the final period date.
 
 ## Monthly Reporting 2016–2026
 
