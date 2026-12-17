@@ -1,0 +1,2 @@
+# December journal controls
+The Advanced development company has two December 31, 2026 planning journals. J003781 represents L1 and J007520 represents L2. Each journal debits Depreciation and credits BU Equipment:Depreciation for $500. Each memo carries the location code. Exclude these journal IDs from repeat imports. Other batches remain development files. The production ledger is outside this project.

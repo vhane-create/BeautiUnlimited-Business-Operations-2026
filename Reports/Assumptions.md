@@ -1,5 +1,5 @@
 # Operating assumptions • generated series
-The simulation starts both sites with $350,000 each. Opening capital finances early losses, $90,000 equipment per site and working capital. The 2020 demand factor falls from 69% to 59% and rebounds to 70% in 2021. Seasonal factors range from 0.93 to 1.055. Promotional pricing reduces the 2025 list basis by 1.5%, raising the 2026 growth comparison. Prices grow from 57% of catalog at 5.8% annually, with site multipliers of 1.012 and 0.988. No external economic series is used.
+The model starts both sites with $350,000 each. Opening capital finances early losses, $90,000 equipment per site and working capital. The 2020 demand factor falls from 69% to 59% and rebounds to 70% in 2021. Seasonal factors range from 0.93 to 1.055. Promotional pricing reduces the 2025 list basis by 1.5%, raising the 2026 growth comparison. Prices grow from 57% of catalog at 5.8% annually, with site multipliers of 1.012 and 0.988. No external economic series is used.
 
 Five weekly shifts include one unpaid hour. The calendar includes all Tuesday–Saturday dates. The appointment engine limits a provider to 435 minutes daily. A target booking factor and discrete service lengths drive appointments. Retail attaches with probability 46%. The 600-client pool per site retains 82% of eligible IDs. Reported retention uses actual simulated visits.
 

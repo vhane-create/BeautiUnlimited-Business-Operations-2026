@@ -1,6 +1,6 @@
 # Executive Dashboards
 
-BeautiUnlimited • Operating simulation
+BeautiUnlimited • Operating plan
 
 The year and period filters determine the displayed performance. The annual chart retains every month for context. Site comparison always shows both locations. Gross sales include discounts before deductions. Utilization divides aggregate booked minutes by available minutes. Ending cash uses the final month.
 

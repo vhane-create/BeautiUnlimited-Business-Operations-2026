@@ -1,6 +1,6 @@
 # Location 1 Operations
 
-BeautiUnlimited • Operating simulation
+BeautiUnlimited • Operating plan
 
 BU001 reviews provider coverage, retail stock and close controls for L1. Route extension and bridal services to BU002, standard hair services to BU003 and skincare to BU004. BU005 coordinates the front desk. Compare sales per available minute and protect breaks on high-volume days.
 

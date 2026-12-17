@@ -1,6 +1,6 @@
 # Annual Reporting
 
-BeautiUnlimited • Operating simulation
+BeautiUnlimited • Operating plan
 
 Reconcile twelve monthly periods except 2016, which starts in March. Confirm asset lives and closing inventory. Review prepaid, deferred and accrued balances. Reconcile distributions to owner equity. Carry earnings into the next opening equity balance and lock the approved version.
 

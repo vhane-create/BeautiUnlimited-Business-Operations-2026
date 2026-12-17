@@ -1,6 +1,6 @@
 # BeautiUnlimited Salon & Spa LLC
 
-Corporate operations manual • Simulation
+Corporate operations manual • Planning
 
 ## Corporate Business Profile
 
@@ -104,7 +104,7 @@ Prioritize retention above 75% and stable contribution per hour. At sustained ut
 
 ## Financial Modeling
 
-Start with posted simulation amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
+Start with modeled amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
 
 ## Business Valuation
 
@@ -120,7 +120,7 @@ L1 and L2 are sites. BU001–BU010 identify positions. V01–V08 identify counte
 
 ## Technology Integration
 
-QuickBooks development CSVs use account names and site codes. Excel consumes the same business keys. GitHub stores versioned simulation code, public reports and controls. Preserve the transaction ID across exports. Reject duplicate keys and unmatched site codes before reloading any period.
+QuickBooks development CSVs use account names and site codes. Excel consumes the same business keys. GitHub stores versioned model code, public reports and controls. Preserve the transaction ID across exports. Reject duplicate keys and unmatched site codes before reloading any period.
 
 ## Location 1 Operations
 
