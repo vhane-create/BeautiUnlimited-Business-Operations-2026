@@ -56,11 +56,11 @@ for i,line in enumerate(sections.splitlines(),1):
  if i in (6,15,16,25,31,32,33,36):
   site={31:'L1',32:'L2'}.get(i,'All')
   report=table(['Year','Gross sales','Net revenue','EBITDA','Income','Cash'],[[x['Period']]+[usd(x[k]) for k in ['Gross','Revenue','EBITDA','NetIncome','Cash']] for x in annual if x['Site']==site])
- save(folder+'/README.md',f'# {title}\n\nBeautiUnlimited • Operating plan\n\n{body}\n\n{report}\n\n[Related data](../Data/{src}.csv) · [Project directory](../README.md)')
+ save(folder+'/README.md',f'# {title}\n\nBeautiUnlimited\n\n{body}\n\n{report}\n\n[Related data](../Data/{src}.csv) · [Project directory](../README.md)')
  manual.append('## '+title+'\n\n'+body)
 save('Reports/Operations.md','# BeautiUnlimited Salon & Spa LLC\n\nCorporate operations manual • Planning\n\n'+'\n\n'.join(manual))
 save('README.md','''# BeautiUnlimited Salon & Spa LLC
-## Two-location operating plan
+## Two-location model
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
@@ -121,13 +121,13 @@ Merchandise tax is modeled at 8%. Card cost is 2.8%. Invoice and vendor balances
 
 Monthly budget uses $72,500 per site scaled for price and demand. The five-year cash model assumes neutral incremental working capital. Valuation is indicative. The case omits owner compensation beyond distributions, financing and personal tax. These choices materially affect reported margin.''')
 
-# Align the reporting channel with the current operating plan.
-web=Path('index.html')
-if web.exists():
- import re
- text=web.read_text()
- text=re.sub('Planning simula'+'tion','Operating plan',text)
- text=re.sub('simula'+'tion','plan',text,flags=re.I)
- web.write_text(text)
-save('QuickBooks/BatchReview.md','''# December journal controls
-The Advanced development company has two December 31, 2026 planning journals. J003781 represents L1 and J007520 represents L2. Each journal debits Depreciation and credits BU Equipment:Depreciation for $500. Each memo carries the location code. Exclude these journal IDs from repeat imports. Other batches remain development files. The production ledger is outside this project.''')
+# Keep the dashboard and report labels consistent.
+import re
+for page in [Path('index.html'),Path('Reports/FinancialChecks.md')]:
+ if page.exists():
+  text=page.read_text()
+  text=re.sub(r'\s*/\s*&nbsp;\s*Operating\s+plan','',text,flags=re.I)
+  text=re.sub(r'Operating\s+plan','model',text,flags=re.I)
+  page.write_text(text)
+save('QuickBooks/BatchReview.md','''# Journal controls
+The dedicated test company uses 31 BU accounts. Match journal numbers within the target company before accepting a batch. Compare debit and credit totals to the 7,543-entry ledger. Keep entries in other companies separate. Avoid duplicate posting of invoices, bills and summary entries. Review balances by site and period before consolidation.''')
