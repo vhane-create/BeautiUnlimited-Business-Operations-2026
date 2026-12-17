@@ -1,10 +1,10 @@
 # BeautiUnlimited Salon & Spa LLC
-## Two-location model
+## Two-Location Pro Forma Financial Overview
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
 
-In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The generated case is isolated from production books, official payroll and licensing records.
+In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The pro forma analysis is isolated from production books, official payroll and licensing records.
 
 ### Operating architecture
 ```mermaid
