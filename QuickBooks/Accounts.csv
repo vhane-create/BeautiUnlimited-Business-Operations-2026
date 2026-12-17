@@ -1,0 +1,32 @@
+Number,Name,Type,DetailType
+1000,Operating,Bank,Checking
+1010,Savings,Bank,Savings
+1020,Processor clearing,Other Current Assets,Other Current Assets
+1100,Receivables,Accounts receivable (A/R),Accounts Receivable (A/R)
+1200,Inventory,Other Current Assets,Other Current Assets
+1300,Prepaid insurance,Other Current Assets,Other Current Assets
+1500,Equipment,Fixed Assets,Machinery & Equipment
+1590,Accumulated depreciation,Fixed Assets,Accumulated Depreciation
+2000,Payables,Accounts payable (A/P),Accounts Payable (A/P)
+2010,Company card,Credit Card,Credit Card
+2020,Accrued utilities,Other Current Liabilities,Other Current Liabilities
+2030,Payroll payable,Other Current Liabilities,Other Current Liabilities
+2040,Sales tax payable,Other Current Liabilities,Other Current Liabilities
+2050,Gift liability,Other Current Liabilities,Other Current Liabilities
+3000,Capital,Equity,Owner's Equity
+3010,Draws,Equity,Owner's Equity
+4000,Services,Income,Service/Fee Income
+4010,Retail,Income,Sales of Product Income
+4100,Discounts,Income,Service/Fee Income
+4110,Refunds,Income,Service/Fee Income
+5000,Materials,Cost of Goods Sold,Supplies & Materials - COGS
+5010,Provider labor,Cost of Goods Sold,Supplies & Materials - COGS
+6000,Support labor,Expenses,Other Business Expenses
+6010,Rent,Expenses,Other Business Expenses
+6020,Utilities,Expenses,Other Business Expenses
+6030,Insurance,Expenses,Other Business Expenses
+6040,Marketing,Expenses,Other Business Expenses
+6050,Maintenance,Expenses,Other Business Expenses
+6060,Merchant fees,Expenses,Other Business Expenses
+6070,Depreciation,Expenses,Other Business Expenses
+6080,Administration,Expenses,Other Business Expenses

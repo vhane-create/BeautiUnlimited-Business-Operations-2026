@@ -1,2 +1,63 @@
-# BeautiUnlimited-Business-Operations-2026
-BeautiUnlimited Salon &amp; Spa LLC | Two-location financial planning and operating simulation • 2016–2026
+# BeautiUnlimited Salon & Spa LLC
+## Two-location operating simulation
+March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
+
+[Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
+
+In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The generated case is isolated from production books, official payroll and licensing records.
+
+### Operating architecture
+```mermaid
+flowchart TD
+ A[Service and retail activity] --> B[Sales and inventory]
+ A --> C[Time and incentives]
+ B --> D[Accounting journal]
+ C --> D
+ D --> E[QuickBooks development files]
+ D --> F[Excel reporting data]
+ F --> G[Reconciliation]
+ E --> G
+ G --> H[GitHub reporting]
+```
+
+### Directory
+1. [Corporate Business Profile](01-Corporate-Business-Profile/README.md)
+2. [Executive Leadership](02-Executive-Leadership/README.md)
+3. [Company History](03-Company-History/README.md)
+4. [Organizational Structure](04-Organizational-Structure/README.md)
+5. [Business Operations](05-Business-Operations/README.md)
+6. [Financial Management](06-Financial-Management/README.md)
+7. [QuickBooks Accounting](07-QuickBooks-Accounting/README.md)
+8. [Advanced Excel Models](08-Advanced-Excel-Models/README.md)
+9. [Workforce Management](09-Workforce-Management/README.md)
+10. [Payroll Administration](10-Payroll-Administration/README.md)
+11. [Customer Management](11-Customer-Management/README.md)
+12. [Inventory Management](12-Inventory-Management/README.md)
+13. [Vendor Management](13-Vendor-Management/README.md)
+14. [Revenue Management](14-Revenue-Management/README.md)
+15. [Profitability Analysis](15-Profitability-Analysis/README.md)
+16. [Executive Dashboards](16-Executive-Dashboards/README.md)
+17. [SQL Analytics](17-SQL-Analytics/README.md)
+18. [Python Analytics](18-Python-Analytics/README.md)
+19. [Business Intelligence](19-Business-Intelligence/README.md)
+20. [Internal Controls](20-Internal-Controls/README.md)
+21. [Financial Reconciliation](21-Financial-Reconciliation/README.md)
+22. [Standard Operating Procedures](22-Standard-Operating-Procedures/README.md)
+23. [Business Process Automation](23-Business-Process-Automation/README.md)
+24. [Corporate Governance](24-Corporate-Governance/README.md)
+25. [Strategic Business Planning](25-Strategic-Business-Planning/README.md)
+26. [Financial Modeling](26-Financial-Modeling/README.md)
+27. [Business Valuation](27-Business-Valuation/README.md)
+28. [Risk Management](28-Risk-Management/README.md)
+29. [Data Documentation](29-Data-Documentation/README.md)
+30. [Technology Integration](30-Technology-Integration/README.md)
+31. [Location 1 Operations](31-Location-1-Operations/README.md)
+32. [Location 2 Operations](32-Location-2-Operations/README.md)
+33. [Consolidated Financial Management](33-Consolidated-Financial-Management/README.md)
+34. [Monthly Reporting 2016–2026](34-Monthly-Reporting-2016-2026/README.md)
+35. [Quarterly Reporting](35-Quarterly-Reporting/README.md)
+36. [Annual Reporting](36-Annual-Reporting/README.md)
+37. [Employee Productivity](37-Employee-Productivity/README.md)
+38. [Accounting Procedures](38-Accounting-Procedures/README.md)
+39. [Quality Assurance](39-Quality-Assurance/README.md)
+40. [Master Documentation](40-Master-Documentation/README.md)

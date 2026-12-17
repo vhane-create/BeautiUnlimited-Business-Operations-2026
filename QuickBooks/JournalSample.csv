@@ -1,0 +1,5 @@
+JournalNo,JournalDate,AccountName,Debits,Credits,Description,Location,Class
+J003781,12/31/2026,Depreciation,500.0,,SIM Straight line,L1,Operations
+J003781,12/31/2026,Accumulated depreciation,,500.0,SIM Straight line,L1,Operations
+J007520,12/31/2026,Depreciation,500.0,,SIM Straight line,L2,Operations
+J007520,12/31/2026,Accumulated depreciation,,500.0,SIM Straight line,L2,Operations

@@ -1,0 +1,11 @@
+Employee,Site,Role,Department,ReportsTo,Basis,Shift,AnnualPTO,Training
+BU001,L1,Location manager,Admin,Owner,Salary,Tue-Sat 09:00-18:00,80,Close and incident response
+BU002,L1,Senior hairstylist,Hair,BU001,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU003,L1,Hairstylist,Hair,BU001,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU004,L1,Esthetician,Spa,BU001,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU005,L1,Client service coordinator,Front desk,BU001,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU006,L2,Location manager,Admin,Owner,Salary,Tue-Sat 09:00-18:00,80,Close and incident response
+BU007,L2,Senior hairstylist,Hair,BU006,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU008,L2,Hairstylist,Hair,BU006,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU009,L2,Esthetician,Spa,BU006,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery
+BU010,L2,Client service coordinator,Front desk,BU006,Hourly,Tue-Sat 09:00-18:00,80,Safety and service recovery

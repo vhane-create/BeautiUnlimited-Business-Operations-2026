@@ -1,0 +1,16 @@
+SKU,Stream,Minutes,ListPrice,CostRate,Class
+S01,Hair services,60,145,0.045,Service
+S02,Hair extensions,150,495,0.21,Service
+S03,Coloring,105,295,0.09,Service
+S04,Chemical treatments,100,255,0.07,Service
+S05,Luxury salon,120,375,0.07,Service
+S06,Spa treatments,75,175,0.06,Service
+S07,Skincare,60,155,0.08,Service
+S08,Retail beauty,0,58,0.45,Retail
+S09,Haircare products,0,48,0.42,Retail
+S10,Monthly memberships,45,99,0.05,Service
+S11,Premium packages,120,345,0.075,Service
+S12,Gift card redemption,60,150,0.04,Service
+S13,Bridal,115,355,0.09,Service
+S14,Special event,80,220,0.05,Service
+S15,Product sales,0,39,0.48,Retail

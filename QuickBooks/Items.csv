@@ -1,0 +1,16 @@
+Name,SKU,Type,SalesPrice,IncomeAccount
+Hair services,S01,Service,145,Services
+Hair extensions,S02,Service,495,Services
+Coloring,S03,Service,295,Services
+Chemical treatments,S04,Service,255,Services
+Luxury salon,S05,Service,375,Services
+Spa treatments,S06,Service,175,Services
+Skincare,S07,Service,155,Services
+Retail beauty,S08,NonInventory,58,Retail
+Haircare products,S09,NonInventory,48,Retail
+Monthly memberships,S10,Service,99,Services
+Premium packages,S11,Service,345,Services
+Gift card redemption,S12,Service,150,Services
+Bridal,S13,Service,355,Services
+Special event,S14,Service,220,Services
+Product sales,S15,NonInventory,39,Retail
