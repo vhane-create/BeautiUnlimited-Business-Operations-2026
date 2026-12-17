@@ -1,6 +1,6 @@
 # Strategic Business Planning
 
-BeautiUnlimited • Operating plan
+BeautiUnlimited
 
 Prioritize retention above 75% and stable contribution per hour. At sustained utilization above 90%, move suitable demand to quieter days before extending hours. Review retail attachment, provider training and premium mix quarterly. Release expansion capital only when the downside forecast covers payroll and occupancy.
 

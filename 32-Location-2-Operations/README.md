@@ -1,6 +1,6 @@
 # Location 2 Operations
 
-BeautiUnlimited • Operating plan
+BeautiUnlimited
 
 BU006 directs L2 and reviews staffing against daily demand. BU007 handles specialist services. BU008 covers styling and events. BU009 manages spa services. BU010 reviews arrivals and collections. Offer available appointments here when the first site reaches capacity.
 

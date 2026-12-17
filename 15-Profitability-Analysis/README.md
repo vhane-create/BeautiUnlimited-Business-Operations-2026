@@ -1,6 +1,6 @@
 # Profitability Analysis
 
-BeautiUnlimited • Operating plan
+BeautiUnlimited
 
 Compare net sales per chair hour after consumables and incentive expense. Allocate the remaining cost of each provider by time delivered. Retail has no separate appointment minutes. Reprice a service only after checking rebooking, return risk and lost capacity. Reconcile product-level allocations to payroll before relying on small differences.
 

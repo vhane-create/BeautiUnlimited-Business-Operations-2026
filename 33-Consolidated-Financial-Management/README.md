@@ -1,6 +1,6 @@
 # Consolidated Financial Management
 
-BeautiUnlimited • Operating plan
+BeautiUnlimited
 
 Add both locations for operating flows and same-date balances. Transfers between checking and savings have zero consolidated cash effect. No intersite trading is modeled. Review the combined debt, working-capital requirement and planned distributions at the final period date.
 

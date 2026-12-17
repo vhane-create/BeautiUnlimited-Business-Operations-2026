@@ -1,5 +1,5 @@
 # BeautiUnlimited Salon & Spa LLC
-## Two-location operating plan
+## Two-location model
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)

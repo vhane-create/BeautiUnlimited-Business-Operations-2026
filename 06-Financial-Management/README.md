@@ -1,6 +1,6 @@
 # Financial Management
 
-BeautiUnlimited • Operating plan
+BeautiUnlimited
 
 Bridge gross sales to net by subtracting promotions and refunds. Deduct materials and loaded provider payroll for gross profit. Support payroll, occupancy, administration, marketing, maintenance and settlement costs reduce EBITDA. Straight-line depreciation reduces operating income. The case assumes no borrowing or entity income tax. Owner distributions reduce equity.
 

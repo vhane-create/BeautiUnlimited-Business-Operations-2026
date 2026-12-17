@@ -1,4 +1,4 @@
-# Two-location operating plan | Financial checks
+# Two-location model | Financial checks
 March 2016 through December 2026 · USD
 
 | Comparison | Coverage | Largest difference at cent precision |
@@ -9,4 +9,4 @@ March 2016 through December 2026 · USD
 | Combined locations to consolidated revenue, profit, cash, assets, liabilities and equity | 130 months | $0.00 |
 | Opening cash plus operating cash flow, contributions less capital expenditures and draws to closing cash | 130 months | $0.00 |
 
-Payroll checks cover ten positions and use the rates in the operating plan. The checks compare the planning ledger, schedules and Excel workbooks. QuickBooks report reconciliation remains open.
+Payroll checks cover ten positions and use the rates in the model. The checks compare the planning ledger, schedules and Excel workbooks. QuickBooks report reconciliation remains open.
