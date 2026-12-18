@@ -1,4 +1,56 @@
 # BeautiUnlimited | Business Operations
+
+## Data licensing proposal
+
+**BeautiUnlimited Salon & Spa LLC** · Springfield, Missouri and Springfield, Illinois
+
+Can a reviewer trace a salon sale from the appointment book to the bank deposit, even when a refund and a processing fee land in the same batch? We propose a paid pilot for teams evaluating how software handles that work across two locations.
+
+**Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. The dates describe the periods represented in purpose-built, synthetic operating data. Historical licensing eligibility remains unverified. Workforce positions describe staffing scenarios. The continuing budget below is outside the licensing scope.
+
+| Workflow | Records to compare | Review question |
+|---|---|---|
+| Booking and staffing | Visit, service duration, provider shift and location | Can the provider complete the service before a protected break? |
+| Sales and collections | Receipt, invoice, payment and credit | Did a payment settle an invoice without counting the sale twice? |
+| Purchasing and inventory | Order, supplier bill, stock received and supplies used | Which location needs replenishment after outstanding orders are considered? |
+| Merchant settlements | Card batch, refunds, fees and deposit | Which deposits require investigation before closing the month? |
+
+### Try a settlement review
+
+For each independent synthetic batch, subtract refunds and fees from card sales. Compare the result with the reported deposit. All amounts are in USD.
+
+| Batch | Site | Card sales | Refunds | Fees | Reported deposit |
+|---|---|---:|---:|---:|---:|
+| S01 | MO | 1,250.00 | 50.00 | 33.60 | 1,166.40 |
+| S02 | IL | 980.00 | 0.00 | 27.44 | 952.56 |
+| S03 | MO | 825.00 | 25.00 | 22.40 | 802.60 |
+| S04 | IL | 640.00 | 15.00 | 17.50 | 590.00 |
+
+<details>
+<summary>Check the results and review criteria</summary>
+
+S01 and S02 balance. S03 is $25.00 above the expected $777.60. S04 is $17.50 below the expected $607.50. The combined difference of $7.50 hides two exceptions. Review the refund on S03 and the fee on S04 against the processor statements before making any adjustment.
+
+A passing response calculates all four deposits to the cent, identifies both exceptions by site and leaves unresolved entries unchanged.
+
+</details>
+
+### Proposed pilot and commercial terms
+
+We propose delivering a limited, versioned data extract, field definitions, a record of how the data was created and separate validation checks. Reviewers could test record linkage, missing values, duplicate detection and reconciliation by location. Customer and employee identities, credentials and private accounting exports are excluded.
+
+We invite a written licensing offer covering permitted uses, compensation, retention, redistribution and acceptance criteria. Any historical extract would require separate source verification, rights review and agreement on privacy controls.
+
+### Second phase · Reinforcement learning and revenue sharing
+
+The internal evaluation library covers **45 task types and 11,700 generated cases**. Internal checks exercised scoring, retries, invalid answers, session resets and database recovery. These checks measure software behavior. Independent performance evaluation remains open.
+
+A follow-on pilot could score whether an agent finds both settlement errors, requests the right evidence and avoids duplicate postings. We propose agreeing on held-out cases, expert review, revenue sharing and reporting terms before commercial deployment.
+
+---
+
+## Internal planning coverage
+
 **March 2016 – December 2027** · 142 months · 284 location periods
 
 Springfield, Missouri and Springfield, Illinois each have five full-time planning positions and one regular part-time nail technician. The owner and executive director manages both locations separately.
