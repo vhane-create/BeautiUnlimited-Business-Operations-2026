@@ -1,3 +1,39 @@
+# BeautiUnlimited | Business Operations
+**March 2016 – December 2027** · 142 months · 284 location periods
+
+Springfield, Missouri and Springfield, Illinois each have five full-time planning positions and one regular part-time nail technician. The owner and executive director manages both locations separately.
+
+| Period | Months | Location months | Workforce months | Classification |
+|---|---:|---:|---:|---|
+| March 2016 – December 2026 | 130 | 260 | 1,560 | Expanded pro forma comparison |
+| January – December 2027 | 12 | 24 | 144 | Continuing budget |
+| Combined | 142 | 284 | 1,704 | Planning |
+
+The ten-position baseline remains available for comparison. The twelve-position analysis adds nail service capacity, payroll, supplies, processing costs and executive travel. The 2027 budget uses original closing balances and excludes the retrospective adjustment from opening cash.
+
+## Period directory
+
+| Year | Months | Locations | Workforce months | Reporting scope |
+|---|---:|---:|---:|---|
+| 2016 | 10 | 2 | 120 | March–December |
+| 2017 | 12 | 2 | 144 | January–December |
+| 2018 | 12 | 2 | 144 | January–December |
+| 2019 | 12 | 2 | 144 | January–December |
+| 2020 | 12 | 2 | 144 | January–December |
+| 2021 | 12 | 2 | 144 | January–December |
+| 2022 | 12 | 2 | 144 | January–December |
+| 2023 | 12 | 2 | 144 | January–December |
+| 2024 | 12 | 2 | 144 | January–December |
+| 2025 | 12 | 2 | 144 | January–December |
+| 2026 | 12 | 2 | 144 | January–December |
+| 2027 | 12 | 2 | 144 | Annual budget |
+
+The two part-time schedules run Thursday through Saturday from 10 AM to 4 PM Central. Owner travel requires approval. Development data and budget scenarios are separate from historical accounting evidence.
+
+---
+
+## Archived ten-position reporting baseline
+
 # BeautiUnlimited Salon & Spa LLC
 ## Two-Location Pro Forma Financial Overview
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
