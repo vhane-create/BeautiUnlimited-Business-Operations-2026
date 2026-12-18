@@ -1,8 +1,32 @@
 ![BeautiUnlimited Salon & Spa LLC • Business Operations • Springfield, Missouri and Springfield, Illinois](brand-banner.svg)
 
 <p align="center">
-<a href="#data-licensing-proposal"><b>Data licensing</b></a>　 ·　 <a href="#settlement-review"><b>Sample task</b></a>　 ·　 <a href="#rl-pilot"><b>RL pilot</b></a>　 ·　 <a href="https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/"><b>Open dashboard ↗</b></a>
+<a href="#salon-portfolio"><b>Salon portfolio</b></a>　 ·　 <a href="#data-licensing-proposal"><b>Data licensing</b></a>　 ·　 <a href="#settlement-review"><b>Sample task</b></a>　 ·　 <a href="#rl-pilot"><b>RL pilot</b></a>　 ·　 <a href="https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/"><b>Open dashboard ↗</b></a>
 </p>
+
+## Salon portfolio
+
+**Vannetta Haney　 /　 Owner & stylist　 /　 Since 2016**
+
+I specialize in natural hair, custom color and loc work, from starting new locs to attaching, reattaching and repairing existing ones.
+
+**Balayage**　 /　 I hand-paint highlights to create a soft transition between the base color and lighter strands.
+
+| Selected work | From my salon archive |
+|:--|:--|
+| **Color correction on locs** | [Watch the color correction ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3N3t64oAO9/) · February 11, 2024 |
+| **Loc attachments & repair** | [Watch a reattachment and repair ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3yMwoOAudH/) · February 25, 2024 |
+| **Starter locs** | [Watch the styling and lineup ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3t8_bWocHx/) · February 23, 2024 |
+| **Blue ombré braids** | [See the color transition ↗](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3Qk_z1yYcd/) · February 12, 2024 |
+| **Goddess passion twists** | [Watch the finished style ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C5lIXr3AfMj/) · April 10, 2024 |
+
+**Explore more styles on Instagram**
+
+[Locs](https://www.instagram.com/stories/highlights/17975852912117632/)　·　[Instant locs](https://www.instagram.com/stories/highlights/18276619465119843/)　·　[Butterfly locs](https://www.instagram.com/stories/highlights/17989970080849505/)　·　[Wicks](https://www.instagram.com/stories/highlights/17976328978952370/)　·　[Braids](https://www.instagram.com/stories/highlights/18133294504295801/)　·　[Silk presses](https://www.instagram.com/stories/highlights/17898280856696405/)
+
+[**View the full BeautiUnlimited gallery ↗**](https://www.instagram.com/beautiunlimited_hair.inatural/)
+
+---
 
 ## Data licensing proposal
 
