@@ -19,24 +19,18 @@ I paired purple and silver using hand-painted highlights for a soft transition b
 I cut and colored this mohawk to bring out its shape with the contrast between bright orange and black.
 
 **Color correction　 /　 Locs**  
-[Watch the color correction](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3N3t64oAO9/) · February 11, 2024
+I work with existing color on locs to correct uneven tones.
 
 **Blue ombré　 /　 Braids**  
-[See the blue-to-silver transition up close](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3Qk_z1yYcd/) · February 12, 2024　 ·　 [View the full length](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3p0vb4O-df/) · February 22, 2024
+I blended blue into silver along the length of the braids.
 
 ### Locs and protective styles
 
-| Selected work | From my salon archive |
-|:--|:--|
-| **Loc attachments & repair** | [Watch a reattachment and repair ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3yMwoOAudH/) · February 25, 2024 |
-| **Starter locs** | [Watch the styling and lineup ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3t8_bWocHx/) · February 23, 2024 |
-| **Goddess passion twists** | [Watch the finished style ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C5lIXr3AfMj/) · April 10, 2024 |
-
-**Explore more styles on Instagram**
-
-[Locs](https://www.instagram.com/stories/highlights/17975852912117632/)　·　[Instant locs](https://www.instagram.com/stories/highlights/18276619465119843/)　·　[Butterfly locs](https://www.instagram.com/stories/highlights/17989970080849505/)　·　[Wicks](https://www.instagram.com/stories/highlights/17976328978952370/)　·　[Braids](https://www.instagram.com/stories/highlights/18133294504295801/)　·　[Silk presses](https://www.instagram.com/stories/highlights/17898280856696405/)
-
-[**View the full BeautiUnlimited gallery ↗**](https://www.instagram.com/beautiunlimited_hair.inatural/)
+| Specialty | Services |
+|---|---|
+| Locs | Starter locs, instant locs, attachments, reattachments, repairs and wicks |
+| Braids and twists | Braiding, goddess passion twists and butterfly locs |
+| Natural hair | Natural styling and silk presses |
 
 ---
 
