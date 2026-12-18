@@ -56,6 +56,24 @@ BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon v
 
 </details>
 
+### Commercial evaluation scope
+
+The proposed pilot tests whether a buyer’s system can follow a sale through collection, a return and final settlement across two locations. Location-level checks expose errors that disappear in a combined total.
+
+| Development register through December 18, 2026 | Workflow records |
+|---|---:|
+| Springfield, Missouri | 61,270 |
+| Springfield, Illinois | 59,912 |
+| **Combined** | **121,182** |
+
+These counts cover generated workflow records, including nonposting purchase orders. They measure the source register, not historical transaction volume or completed QuickBooks imports.
+
+**Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. This check establishes linkage. Payment accuracy and tax treatment require separate tests.
+
+**Proposed first delivery.** A two-location settlement extract with a field dictionary, linkage rules and independently scored exceptions. We request a paid evaluation fee and a separate commercial license offer specifying permitted uses, term, renewal and redistribution rights.
+
+[View the runnable settlement review](settlement_review.py) · Python 3 · Four synthetic batches · Offline, read-only
+
 ## Settlement review
 
 For each independent synthetic batch, subtract refunds and fees from card sales. Compare the result with the reported deposit. All amounts are in USD.
