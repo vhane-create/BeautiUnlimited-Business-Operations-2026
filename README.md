@@ -1,12 +1,21 @@
-# BeautiUnlimited | Business Operations
+![BeautiUnlimited Salon & Spa LLC • Business Operations • Springfield, Missouri and Springfield, Illinois](brand-banner.svg)
+
+<p align="center">
+<a href="#data-licensing-proposal"><b>Data licensing</b></a>　 ·　 <a href="#settlement-review"><b>Sample task</b></a>　 ·　 <a href="#rl-pilot"><b>RL pilot</b></a>　 ·　 <a href="https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/"><b>Open dashboard ↗</b></a>
+</p>
 
 ## Data licensing proposal
 
-**BeautiUnlimited Salon & Spa LLC** · Springfield, Missouri and Springfield, Illinois
+**From appointment to bank deposit**  
+BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon visit across scheduling, inventory and accounting. A single refund can affect a provider’s commission, a customer’s balance and the deposit a manager expects at closing.
 
-Can a reviewer trace a salon sale from the appointment book to the bank deposit, even when a refund and a processing fee land in the same batch? We propose a paid pilot for teams evaluating how software handles that work across two locations.
+> **Two locations　 ·　 45 task types　 ·　 11,700 generated evaluation cases**  
+> The sample below shows how an apparently small difference can hide two separate settlement errors.
 
 **Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. The dates describe the periods represented in purpose-built, synthetic operating data. Historical licensing eligibility remains unverified. Workforce positions describe staffing scenarios. The continuing budget below is outside the licensing scope.
+
+<details>
+<summary><strong>Explore the four operating workflows</strong></summary>
 
 | Workflow | Records to compare | Review question |
 |---|---|---|
@@ -15,7 +24,9 @@ Can a reviewer trace a salon sale from the appointment book to the bank deposit,
 | Purchasing and inventory | Order, supplier bill, stock received and supplies used | Which location needs replenishment after outstanding orders are considered? |
 | Merchant settlements | Card batch, refunds, fees and deposit | Which deposits require investigation before closing the month? |
 
-### Try a settlement review
+</details>
+
+## Settlement review
 
 For each independent synthetic batch, subtract refunds and fees from card sales. Compare the result with the reported deposit. All amounts are in USD.
 
@@ -41,7 +52,9 @@ We propose delivering a limited, versioned data extract, field definitions, a re
 
 We invite a written licensing offer covering permitted uses, compensation, retention, redistribution and acceptance criteria. Any historical extract would require separate source verification, rights review and agreement on privacy controls.
 
-### Second phase · Reinforcement learning and revenue sharing
+## RL pilot
+
+**Phase two　 /　 Reinforcement learning and revenue sharing**
 
 The internal evaluation library covers **45 task types and 11,700 generated cases**. Internal checks exercised scoring, retries, invalid answers, session resets and database recovery. These checks measure software behavior. Independent performance evaluation remains open.
 
@@ -63,7 +76,8 @@ Springfield, Missouri and Springfield, Illinois each have five full-time plannin
 
 The ten-position baseline remains available for comparison. The twelve-position analysis adds nail service capacity, payroll, supplies, processing costs and executive travel. The 2027 budget uses original closing balances and excludes the retrospective adjustment from opening cash.
 
-## Period directory
+<details>
+<summary><strong>View annual coverage by reporting period</strong></summary>
 
 | Year | Months | Locations | Workforce months | Reporting scope |
 |---|---:|---:|---:|---|
@@ -84,7 +98,10 @@ The two part-time schedules run Thursday through Saturday from 10 AM to 4 PM Cen
 
 ---
 
-## Archived ten-position reporting baseline
+</details>
+
+<details>
+<summary><strong>Explore the archived ten-position baseline and operating architecture</strong></summary>
 
 # BeautiUnlimited Salon & Spa LLC
 ## Two-Location Pro Forma Financial Overview
@@ -108,7 +125,12 @@ flowchart TD
  G --> H[GitHub reporting]
 ```
 
-### Directory
+</details>
+
+## Directory
+
+<details>
+<summary><strong>Browse all 40 project folders</strong></summary>
 1. [Corporate Business Profile](01-Corporate-Business-Profile/README.md)
 2. [Executive Leadership](02-Executive-Leadership/README.md)
 3. [Company History](03-Company-History/README.md)
@@ -149,3 +171,6 @@ flowchart TD
 38. [Accounting Procedures](38-Accounting-Procedures/README.md)
 39. [Quality Assurance](39-Quality-Assurance/README.md)
 40. [Master Documentation](40-Master-Documentation/README.md)
+
+
+</details>
