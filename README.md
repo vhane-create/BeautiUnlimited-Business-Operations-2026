@@ -10,14 +10,26 @@
 
 I specialize in natural hair, custom color and loc work, from starting new locs to attaching, reattaching and repairing existing ones.
 
-**Balayage**　 /　 I hand-paint highlights to create a soft transition between the base color and lighter strands.
+### Signature color work
+
+**Purple & silver　 /　 Balayage**  
+I paired purple and silver using hand-painted highlights for a soft transition between the two shades.
+
+**Orange & black　 /　 Mohawk cut and color**  
+I cut and colored this mohawk to bring out its shape with the contrast between bright orange and black.
+
+**Color correction　 /　 Locs**  
+[Watch the color correction](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3N3t64oAO9/) · February 11, 2024
+
+**Blue ombré　 /　 Braids**  
+[See the blue-to-silver transition up close](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3Qk_z1yYcd/) · February 12, 2024　 ·　 [View the full length](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3p0vb4O-df/) · February 22, 2024
+
+### Locs and protective styles
 
 | Selected work | From my salon archive |
 |:--|:--|
-| **Color correction on locs** | [Watch the color correction ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3N3t64oAO9/) · February 11, 2024 |
 | **Loc attachments & repair** | [Watch a reattachment and repair ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3yMwoOAudH/) · February 25, 2024 |
 | **Starter locs** | [Watch the styling and lineup ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C3t8_bWocHx/) · February 23, 2024 |
-| **Blue ombré braids** | [See the color transition ↗](https://www.instagram.com/beautiunlimited_hair.inatural/p/C3Qk_z1yYcd/) · February 12, 2024 |
 | **Goddess passion twists** | [Watch the finished style ↗](https://www.instagram.com/beautiunlimited_hair.inatural/reel/C5lIXr3AfMj/) · April 10, 2024 |
 
 **Explore more styles on Instagram**
