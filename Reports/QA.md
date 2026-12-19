@@ -1,6 +1,6 @@
-# Simulation control results
+# Financial planning control results
 
-Each value counts exceptions in the complete pro forma dataset.
+Each count shows how many exceptions the control identified across the full financial plan.
 
 | Control | Exceptions |
 |---|---:|
