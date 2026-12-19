@@ -42,7 +42,7 @@ BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon v
 > **Two locations　 ·　 45 task types　 ·　 11,700 evaluation cases**  
 > The sample below shows how an apparently small difference can hide two separate settlement errors.
 
-**Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. The dates cover operational exercises prepared for the pilot. Workforce planning and budget projections are maintained separately. Historical records require a separate licensing review.
+**Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. Workforce planning and budget projections are maintained separately. Historical records require a separate licensing review.
 
 <details>
 <summary><strong>Explore the four operating workflows</strong></summary>
@@ -65,8 +65,6 @@ The proposed pilot tests whether a buyer’s system can follow a sale through co
 | Springfield, Missouri | 61,270 |
 | Springfield, Illinois | 59,912 |
 | **Combined** | **121,182** |
-
-These counts cover workflow test records, including nonposting purchase orders. Historical sales and QuickBooks posting activity are tracked separately.
 
 **Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. This check establishes linkage. Payment accuracy and tax treatment require separate tests.
 
@@ -104,7 +102,7 @@ We invite a written licensing offer covering permitted uses, compensation, reten
 
 **Phase two　 /　 Reinforcement learning and revenue sharing**
 
-The internal evaluation library covers **45 task types and 11,700 evaluation cases**. Internal checks exercised scoring, retries, invalid answers, session resets and database recovery. These checks measure software behavior. Independent performance evaluation remains open.
+The internal evaluation library covers **45 task types and 11,700 evaluation cases**.
 
 A follow-on pilot could score whether an agent finds both settlement errors, requests the right evidence and avoids duplicate postings. We propose agreeing on held-out cases, expert review, revenue sharing and reporting terms before commercial deployment.
 
