@@ -18,5 +18,4 @@ BU001 reviews provider coverage, retail stock and close controls for L1. Route e
 | 2025 | $810,040.74 | $798,362.63 | $157,403.79 | $146,903.79 | $425,031.18 |
 | 2026 | $896,713.06 | $882,968.90 | $204,625.71 | $197,125.71 | $544,987.61 |
 
-
 [Related data](../Data/Monthly.csv) · [Project directory](../README.md)
