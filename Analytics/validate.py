@@ -41,5 +41,5 @@ for n,q in enumerate(queries):
  with open('Reports/'+['Financial','Efficiency','Mix'][n]+'.csv','w') as f:csv.writer(f).writerows([[x[0] for x in cur.description]]+cur.fetchall())
 results={k:len(db.execute(v).fetchall()) for k,v in tests.items()}
 print(results)
-Path('Reports/QA.md').write_text('# Simulation control results\n\nEach value counts exceptions in the full generated dataset.\n\n| Control | Exceptions |\n|---|---:|\n'+'\n'.join(f'| {k} | {v} |' for k,v in results.items()))
+Path('Reports/QA.md').write_text('# Financial planning control results\n\nEach count shows how many exceptions the control identified across the full financial plan.\n\n| Control | Exceptions |\n|---|---:|\n'+'\n'.join(f'| {k} | {v} |' for k,v in results.items()))
 assert not any(results.values())
