@@ -18,5 +18,4 @@ BU006 directs L2 and reviews staffing against daily demand. BU007 handles specia
 | 2025 | $779,395.28 | $767,857.29 | $132,940.93 | $122,440.93 | $306,334.14 |
 | 2026 | $865,313.32 | $851,901.42 | $180,293.76 | $172,793.76 | $411,487.11 |
 
-
 [Related data](../Data/Monthly.csv) · [Project directory](../README.md)
