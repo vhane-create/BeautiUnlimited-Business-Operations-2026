@@ -1,4 +1,4 @@
-name: Build simulation reports
+name: Financial and operating reports
 on:
   workflow_dispatch:
   push:
@@ -16,24 +16,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare independent project
+      - name: Prepare reporting workspace
         run: |
           mkdir -p Analytics Data QuickBooks Reports
           for source in simulate.py validate.py publish.py; do
             if test -f "$source"; then mv "$source" Analytics/; fi
           done
-      - name: Generate and check the financial statements
+      - name: Prepare and reconcile financial statements
         run: |
           python3 Analytics/simulate.py
           python3 Analytics/validate.py
           python3 Analytics/publish.py
-      - name: Record validated simulation outputs
+      - name: Save reconciled reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add --all -- README.md Analytics Data Reports QuickBooks [0-9][0-9]-*/
           git add -u
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh modeled statements, test results and corporate directory"
+            git commit -m "Financial statements, reconciliation reports and business directory"
             git push origin HEAD:main
           fi
