@@ -18,5 +18,4 @@ Add both locations for operating flows and same-date balances. Transfers between
 | 2025 | $1,589,436.02 | $1,566,219.92 | $290,344.72 | $269,344.72 | $731,365.32 |
 | 2026 | $1,762,026.38 | $1,734,870.32 | $384,919.47 | $369,919.47 | $956,474.72 |
 
-
 [Related data](../Data/Statements.csv) · [Project directory](../README.md)
