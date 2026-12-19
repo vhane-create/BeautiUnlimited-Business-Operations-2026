@@ -36,7 +36,7 @@ I blended blue into silver along the length of the braids.
 
 ## Data licensing proposal
 
-**From appointment to bank deposit**  
+**BeautiUnlimited Introduction**  
 BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon visit across scheduling, inventory and accounting. A single refund can affect a provider’s commission, a customer’s balance and the deposit a manager expects at closing.
 
 > **Two locations　 ·　 45 task types　 ·　 11,700 evaluation cases**  
@@ -67,7 +67,7 @@ The proposed pilot tests whether a buyer’s system can follow a sale through co
 
 **Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. Payment amounts and tax treatment require separate review.
 
-**Proposed first delivery.** A two-location settlement extract with a field dictionary, linkage rules and independently scored exceptions. We request a paid evaluation fee and a separate commercial license offer specifying permitted uses, term, renewal and redistribution rights.
+**Proposed first delivery.** A two-location settlement extract with a field dictionary, linkage rules and independently scored exceptions.
 
 [View settlement calculations](settlement_review.py) · Python 3 · Four settlement batches · Offline, read-only
 
@@ -95,7 +95,7 @@ Reconcile all four deposits to the cent, identify both exceptions by location an
 
 We propose delivering a limited, versioned data extract, field definitions, a record of how the data was created and separate validation checks. Reviewers could test record linkage, missing values, duplicate detection and reconciliation by location. Customer and employee identities, credentials and private accounting exports are excluded.
 
-We invite a written licensing offer covering permitted uses, compensation, retention, redistribution and acceptance criteria. Any historical extract would require separate source verification, rights review and agreement on privacy controls.
+We invite a written licensing offer covering permitted uses, the evaluation fee, compensation, term, renewal, retention, redistribution and acceptance criteria. Any historical extract would require separate source verification, rights review and agreement on privacy controls.
 
 ## RL pilot
 
