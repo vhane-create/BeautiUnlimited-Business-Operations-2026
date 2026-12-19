@@ -12,7 +12,7 @@ Founder and owner Vannetta Haney sets pricing, staffing and capital policy. Mana
 
 ## Company History
 
-Operations began March 9, 2016. LLC formation followed April 11, 2022. The first pro forma period starts on the operating date. The 2016 partial year and the 2020 demand contraction affect comparisons. The series models ten years of experience through December 2026.
+Operations began March 9, 2016. LLC formation followed April 11, 2022. The first budget period begins on the opening date. The 2016 partial year and the 2020 demand contraction affect comparisons. The series models ten years of experience through December 2026.
 
 ## Organizational Structure
 
@@ -104,7 +104,7 @@ Prioritize retention above 75% and stable contribution per hour. At sustained ut
 
 ## Financial Modeling
 
-Start with pro forma amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
+Start with the projected amounts. Base uses unit multipliers. Growth assumes price +5%, volume +2% and costs +2.5%. Downside uses price −4%, demand −10% and costs +4.5%. Preserve noncash charges, capital spending and owner draws. Monitor cash shortfalls even when book equity remains positive.
 
 ## Business Valuation
 
@@ -160,4 +160,4 @@ Compare each operational key with its parent register. Confirm both sites balanc
 
 ## Master Documentation
 
-Begin with the interactive dashboard, then use the reporting tables for detail. The financial case is a generated planning environment. Keep production systems, filings and licensing evidence outside the project. Use the release directory to locate validation results, schema, accounting files and operating data.
+Begin with the interactive dashboard, then use the reporting tables for detail. The financial model uses budget projections. Keep production systems, filings and licensing evidence outside the project. Use the release directory to locate validation results, schema, accounting files and operating data.
