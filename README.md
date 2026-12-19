@@ -1,7 +1,7 @@
 ![BeautiUnlimited Salon & Spa LLC • Business Operations • Springfield, Missouri and Springfield, Illinois](brand-banner.svg)
 
 <p align="center">
-<a href="#salon-portfolio"><b>Salon portfolio</b></a>　 ·　 <a href="#data-licensing-proposal"><b>Data licensing</b></a>　 ·　 <a href="#settlement-review"><b>Sample task</b></a>　 ·　 <a href="#rl-pilot"><b>RL pilot</b></a>　 ·　 <a href="https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/"><b>Open dashboard ↗</b></a>
+<a href="#salon-portfolio"><b>Salon portfolio</b></a>　 ·　 <a href="#data-licensing-proposal"><b>Data licensing</b></a>　 ·　 <a href="#settlement-review"><b>Settlement review</b></a>　 ·　 <a href="#rl-pilot"><b>RL pilot</b></a>　 ·　 <a href="https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/"><b>Open dashboard ↗</b></a>
 </p>
 
 ## Salon portfolio
@@ -57,19 +57,19 @@ BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon v
 
 ### Commercial evaluation scope
 
-The proposed pilot tests whether a buyer’s system can follow a sale through collection, a return and final settlement across two locations. Location-level checks expose errors that disappear in a combined total.
+The proposed pilot tests whether a buyer’s system can follow a sale through collection, a return and final settlement across two locations.
 
-| Development register through December 18, 2026 | Workflow records |
+| Register through December 18, 2026 | Workflow records |
 |---|---:|
 | Springfield, Missouri | 61,270 |
 | Springfield, Illinois | 59,912 |
 | **Combined** | **121,182** |
 
-**Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. This check establishes linkage. Payment accuracy and tax treatment require separate tests.
+**Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. Payment amounts and tax treatment require separate review.
 
 **Proposed first delivery.** A two-location settlement extract with a field dictionary, linkage rules and independently scored exceptions. We request a paid evaluation fee and a separate commercial license offer specifying permitted uses, term, renewal and redistribution rights.
 
-[View the runnable settlement review](settlement_review.py) · Python 3 · Four settlement exercises · Offline, read-only
+[View settlement calculations](settlement_review.py) · Python 3 · Four settlement batches · Offline, read-only
 
 ## Settlement review
 
@@ -87,7 +87,7 @@ Calculate the expected settlement for each batch by deducting refunds and proces
 
 S01 and S02 balance. S03 is $25.00 above the expected $777.60. S04 is $17.50 below the expected $607.50. The combined difference of $7.50 hides two exceptions. Review the refund on S03 and the fee on S04 against the processor statements before making any adjustment.
 
-A passing response calculates all four deposits to the cent, identifies both exceptions by site and leaves unresolved entries unchanged.
+Reconcile all four deposits to the cent, identify both exceptions by location and leave unresolved entries unchanged.
 
 </details>
 
@@ -139,14 +139,14 @@ The ten-position baseline remains available for comparison. The twelve-position 
 | 2026 | 12 | 2 | 144 | January–December |
 | 2027 | 12 | 2 | 144 | Annual budget |
 
-The two part-time schedules run Thursday through Saturday from 10 AM to 4 PM Central. Owner travel requires approval. Development data and budget scenarios are separate from historical accounting evidence.
+The two part-time schedules run Thursday through Saturday from 10 AM to 4 PM Central. Owner travel requires approval. The budget and evaluation records are separate from the accounting ledger, payroll records and licensing documentation.
 
 ---
 
 </details>
 
 <details>
-<summary><strong>Explore the archived ten-position baseline and operating architecture</strong></summary>
+<summary><strong>View the ten-position budget and reporting process</strong></summary>
 
 # BeautiUnlimited Salon & Spa LLC
 ## Two-Location Projected Financial Overview
@@ -154,7 +154,7 @@ March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
 
-In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The financial projection is isolated from production books, official payroll and licensing records.
+In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion.
 
 ### Operating architecture
 ```mermaid
@@ -163,7 +163,7 @@ flowchart TD
  A --> C[Time and incentives]
  B --> D[Accounting journal]
  C --> D
- D --> E[QuickBooks development files]
+ D --> E[QuickBooks import files]
  D --> F[Excel reporting data]
  F --> G[Reconciliation]
  E --> G
@@ -175,7 +175,7 @@ flowchart TD
 ## Directory
 
 <details>
-<summary><strong>Browse all 40 project folders</strong></summary>
+<summary><strong>Browse all 40 business folders</strong></summary>
 1. [Corporate Business Profile](01-Corporate-Business-Profile/README.md)
 2. [Executive Leadership](02-Executive-Leadership/README.md)
 3. [Company History](03-Company-History/README.md)
