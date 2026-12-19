@@ -1,5 +1,6 @@
 # QuickBooks Online • sandbox batch controls
 
+
 1. Confirm the developer sandbox company and disable live feeds. Select US dollars and accrual reports. Set L1 and L2 as locations and Production, Retail and Operations as classes.
 2. Compare Accounts.csv with default accounts. Map Number, Name, Type and DetailType. Use existing control accounts where required. Confirm local detail-type labels. Add vendors, customers and service or noninventory items in that order.
 3. Import Invoices.csv and Bills.csv as separate test batches where supported. Match dates as MM/DD/YYYY. Set the site per batch if location mapping is unavailable. Check the preview total against source amounts. Keep the same reference ID on retry.
