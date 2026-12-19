@@ -1,4 +1,4 @@
-name: Financial and operating reports
+name: BeautiUnlimited
 on:
   workflow_dispatch:
   push:
@@ -34,6 +34,6 @@ jobs:
           git add --all -- README.md Analytics Data Reports QuickBooks [0-9][0-9]-*/
           git add -u
           if ! git diff --cached --quiet; then
-            git commit -m "Financial statements, reconciliation reports and business directory"
+            git commit -m "BeautiUnlimited"
             git push origin HEAD:main
           fi
