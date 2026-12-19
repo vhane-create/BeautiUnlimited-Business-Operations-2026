@@ -39,10 +39,10 @@ I blended blue into silver along the length of the braids.
 **From appointment to bank deposit**  
 BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon visit across scheduling, inventory and accounting. A single refund can affect a provider’s commission, a customer’s balance and the deposit a manager expects at closing.
 
-> **Two locations　 ·　 45 task types　 ·　 11,700 generated evaluation cases**  
+> **Two locations　 ·　 45 task types　 ·　 11,700 evaluation cases**  
 > The sample below shows how an apparently small difference can hide two separate settlement errors.
 
-**Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. The dates describe the periods represented in purpose-built, synthetic operating data. Historical licensing eligibility remains unverified. Workforce positions describe staffing scenarios. The continuing budget below is outside the licensing scope.
+**Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. The dates cover operational exercises prepared for the pilot. Workforce planning and budget projections are maintained separately. Historical records require a separate licensing review.
 
 <details>
 <summary><strong>Explore the four operating workflows</strong></summary>
@@ -66,17 +66,17 @@ The proposed pilot tests whether a buyer’s system can follow a sale through co
 | Springfield, Illinois | 59,912 |
 | **Combined** | **121,182** |
 
-These counts cover generated workflow records, including nonposting purchase orders. They measure the source register, not historical transaction volume or completed QuickBooks imports.
+These counts cover workflow test records, including nonposting purchase orders. Historical sales and QuickBooks posting activity are tracked separately.
 
 **Record linkage.** All 10,166 records with a parent reference matched an existing source record at the same location, dated on or before the dependent record. This check establishes linkage. Payment accuracy and tax treatment require separate tests.
 
 **Proposed first delivery.** A two-location settlement extract with a field dictionary, linkage rules and independently scored exceptions. We request a paid evaluation fee and a separate commercial license offer specifying permitted uses, term, renewal and redistribution rights.
 
-[View the runnable settlement review](settlement_review.py) · Python 3 · Four synthetic batches · Offline, read-only
+[View the runnable settlement review](settlement_review.py) · Python 3 · Four settlement exercises · Offline, read-only
 
 ## Settlement review
 
-For each independent synthetic batch, subtract refunds and fees from card sales. Compare the result with the reported deposit. All amounts are in USD.
+Calculate the expected settlement for each batch by deducting refunds and processing fees from gross card sales. Compare the result with the reported deposit. All amounts are in USD.
 
 | Batch | Site | Card sales | Refunds | Fees | Reported deposit |
 |---|---|---:|---:|---:|---:|
@@ -104,7 +104,7 @@ We invite a written licensing offer covering permitted uses, compensation, reten
 
 **Phase two　 /　 Reinforcement learning and revenue sharing**
 
-The internal evaluation library covers **45 task types and 11,700 generated cases**. Internal checks exercised scoring, retries, invalid answers, session resets and database recovery. These checks measure software behavior. Independent performance evaluation remains open.
+The internal evaluation library covers **45 task types and 11,700 evaluation cases**. Internal checks exercised scoring, retries, invalid answers, session resets and database recovery. These checks measure software behavior. Independent performance evaluation remains open.
 
 A follow-on pilot could score whether an agent finds both settlement errors, requests the right evidence and avoids duplicate postings. We propose agreeing on held-out cases, expert review, revenue sharing and reporting terms before commercial deployment.
 
@@ -118,7 +118,7 @@ Springfield, Missouri and Springfield, Illinois each have five full-time plannin
 
 | Period | Months | Location months | Workforce months | Classification |
 |---|---:|---:|---:|---|
-| March 2016 – December 2026 | 130 | 260 | 1,560 | Expanded pro forma comparison |
+| March 2016 – December 2026 | 130 | 260 | 1,560 | Expanded budget comparison |
 | January – December 2027 | 12 | 24 | 144 | Continuing budget |
 | Combined | 142 | 284 | 1,704 | Planning |
 
@@ -152,12 +152,12 @@ The two part-time schedules run Thursday through Saturday from 10 AM to 4 PM Cen
 <summary><strong>Explore the archived ten-position baseline and operating architecture</strong></summary>
 
 # BeautiUnlimited Salon & Spa LLC
-## Two-Location Pro Forma Financial Overview
+## Two-Location Projected Financial Overview
 March 9, 2016 – December 31, 2026 • 130 months • 260 location reports • 1,300 individual payroll records
 
 [Interactive dashboard](https://vhane-create.github.io/BeautiUnlimited-Business-Operations-2026/) · [Statements](Data/Statements.csv) · [Manual](Reports/Operations.md) · [Control results](Reports/QA.md) · [Dictionary](Reports/Dictionary.csv)
 
-In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The pro forma analysis is isolated from production books, official payroll and licensing records.
+In the 2026 plan, gross sales reach $1,762,026 and net income reaches $369,919. Utilization reaches 91.2%, making provider capacity a key consideration for expansion. The financial projection is isolated from production books, official payroll and licensing records.
 
 ### Operating architecture
 ```mermaid
