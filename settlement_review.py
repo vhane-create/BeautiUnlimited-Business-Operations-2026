@@ -1,4 +1,4 @@
-"""BeautiUnlimited Salon & Spa LLC | Settlement review exercise, USD cents."""
+"""BeautiUnlimited Salon & Spa LLC | Settlement review, USD cents."""
 from collections import Counter
 
 # Batch, site, gross card sales, refunds, fees, reported deposit
