@@ -40,7 +40,6 @@ I blended blue into silver along the length of the braids.
 BeautiUnlimited proposes a paid pilot to evaluate how software handles a salon visit across scheduling, inventory and accounting. A single refund can affect a provider’s commission, a customer’s balance and the deposit a manager expects at closing.
 
 > **Two locations　 ·　 45 task types　 ·　 11,700 evaluation cases**  
-> The sample below shows how an apparently small difference can hide two separate settlement errors.
 
 **Proposed scope for Begun** · March 9, 2016 through December 18, 2026, with partial opening and closing months. Workforce planning and budget projections are maintained separately. Historical records require a separate licensing review.
 
